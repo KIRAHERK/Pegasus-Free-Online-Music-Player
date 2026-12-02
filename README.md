@@ -18,10 +18,10 @@
 </p>
 
 <p align="center">
+  <img src="docs/screens/lyrics-full-screen.webp" width="200" alt="Full-screen lyrics over the album's animated cover">
+  <img src="docs/screens/lyrics-translated.webp" width="200" alt="Spanish lyrics with an English translation under each line">
   <img src="docs/screens/player-now-playing.webp" width="200" alt="The player in the colours of the song's cover">
-  <img src="docs/screens/queue-smart-shuffle.webp" width="200" alt="The queue with smart shuffle suggestions marked with a star">
-  <img src="docs/screens/playlist-imported.webp" width="200" alt="A playlist imported from Spotify">
-  <img src="docs/screens/recap-year-top-songs.webp" width="200" alt="Your top songs of the year in Recap">
+  <img src="docs/screens/home.webp" width="200" alt="Home: quick picks and recently played">
 </p>
 
 <p align="center">
@@ -33,6 +33,10 @@ Free, no account, no ads. Android 8 or newer.
 
 ## Lyrics
 
+<p align="center">
+  <img src="docs/screens/lyrics-translated-full.webp" width="200" alt="Japanese lyrics in full screen with an English translation">
+</p>
+
 - **Word by word.** Each word fills with light as it's sung, smoothly, on every phone. Songs without word timing light up line by line, and songs without timing still show their lyrics.
 - **Translated.** Songs in other languages get an English line under each original line, slang included. One tap turns it on or off. English and Arabic songs stay as they are.
 - **Full screen.** Lyrics fill the screen over the cover's own colours, with the sung line in the middle. A new song slides in and its colours roll in like a wave.
@@ -42,12 +46,20 @@ Free, no account, no ads. Android 8 or newer.
 
 ## Music on your phone and online
 
+<p align="center">
+  <img src="docs/screens/playlist-imported.webp" width="200" alt="A playlist imported from Spotify">
+</p>
+
 - **Your library.** Songs, albums, artists, folders, playlists, liked songs and history.
 - **Search anything.** Songs, albums, artists and playlists, played straight away. Songs already on your phone come first, marked with a small phone.
 - **Share a link.** Share a YouTube, YouTube Music or Spotify song or playlist to Pegasus (or paste it) and it plays, or becomes your playlist.
 - **Proper names and covers.** Songs get their real name, artist, album and cover when they play.
 
 ## Smart shuffle
+
+<p align="center">
+  <img src="docs/screens/queue-smart-shuffle.webp" width="200" alt="The queue with smart shuffle suggestions marked with a star">
+</p>
 
 Tap shuffle twice for smart shuffle (the shuffle button with a small star). Your songs stay shuffled, and a song like them (same artist, vibe and genre) is mixed in after every two of yours, marked with a star in the queue. Start another playlist and the suggestions follow it.
 
