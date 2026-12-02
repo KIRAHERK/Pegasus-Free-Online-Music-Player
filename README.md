@@ -18,19 +18,27 @@
 </p>
 
 <p align="center">
-  <img src="docs/screens/lyrics-word-by-word.webp" width="200" alt="Lyrics lighting up word by word">
-  <img src="docs/screens/lyrics-translated.webp" width="200" alt="Lyrics with an English translation under each line">
-  <img src="docs/screens/full-player-cover.webp" width="200" alt="The player with the album cover">
-  <img src="docs/screens/playlist.webp" width="200" alt="A playlist">
+  <img src="docs/screens/player-now-playing.webp" width="200" alt="The player in the colours of the song's cover">
+  <img src="docs/screens/queue-smart-shuffle.webp" width="200" alt="The queue with smart shuffle suggestions marked with a star">
+  <img src="docs/screens/playlist-imported.webp" width="200" alt="A playlist imported from Spotify">
+  <img src="docs/screens/recap-year-top-songs.webp" width="200" alt="Your top songs of the year in Recap">
+</p>
+
+<p align="center">
+  <img src="docs/screens/land-lyrics-animated.webp" width="410" alt="Full-screen lyrics sideways, with the album's animated cover">
+  <img src="docs/screens/land-lyrics.webp" width="410" alt="Full-screen lyrics sideways, the sung line lighting up word by word">
 </p>
 
 Free, no account, no ads. Android 8 or newer.
 
 ## Lyrics
 
-- **Word by word.** Each word lights up as it's sung. Songs without word timing light up line by line, and songs without timing still show their lyrics.
+- **Word by word.** Each word fills with light as it's sung, smoothly, on every phone. Songs without word timing light up line by line, and songs without timing still show their lyrics.
 - **Translated.** Songs in other languages get an English line under each original line, slang included. One tap turns it on or off. English and Arabic songs stay as they are.
-- **Full screen.** Lyrics fill the screen over the cover's moving colours, with the playback controls at hand. Animated album covers can play behind them.
+- **Full screen.** Lyrics fill the screen over the cover's own colours, with the sung line in the middle. A new song slides in and its colours roll in like a wave.
+- **Animated covers.** Albums with an animated cover play it beside the lyrics, the right one for the song's own album.
+- **Right on time.** If a song's lyrics come early or late, **Lyrics timing** in the player's ⋮ menu moves them while you watch, and Pegasus remembers it for that song.
+- **Arabic lyrics** have their own font, close to Spotify's.
 
 ## Music on your phone and online
 
@@ -39,6 +47,16 @@ Free, no account, no ads. Android 8 or newer.
 - **Share a link.** Share a YouTube, YouTube Music or Spotify song or playlist to Pegasus (or paste it) and it plays, or becomes your playlist.
 - **Proper names and covers.** Songs get their real name, artist, album and cover when they play.
 
+## Smart shuffle
+
+Tap shuffle twice for smart shuffle (the shuffle button with a small star). Your songs stay shuffled, and a song like them (same artist, vibe and genre) is mixed in after every two of yours, marked with a star in the queue. Start another playlist and the suggestions follow it.
+
+## Offline
+
+- **Songs you played stay on your phone** (up to 1 GB), so they play from History without the internet. Offline, the songs that aren't kept are greyed out.
+- **The next song is ready before it starts**, so there's no waiting between songs.
+- **Lyrics, covers and animated covers** of songs you played show at once, even offline. Settings → Storage shows the space used, with Clear buttons.
+
 ## Downloads
 
 - Download a song, an album or a whole playlist.
@@ -46,23 +64,43 @@ Free, no account, no ads. Android 8 or newer.
 - Saved as real music files in Music/Pegasus, with name, artist and cover, so any music app can play them.
 - A song that fails is tried again at the end.
 
+## Turn it sideways
+
+<p align="center">
+  <img src="docs/screens/land-player.webp" width="410" alt="The player sideways, like a music remote on a desk">
+  <img src="docs/screens/land-home.webp" width="410" alt="Home sideways, with the side bar">
+</p>
+
+- **The player** uses the whole screen with the same space on every side, so your phone becomes a music remote on your desk.
+- **Full-screen lyrics** become a clean screen: the cover (or the animated cover), the song and the lyrics. A tap brings the controls up from under the cover.
+- **Home, Search and Library** move their tabs and the playing song to a slim bar on the left, so the pages use the whole screen.
+- The status bar hides; swipe down from the top to see it. Turning the phone keeps the screen you're on.
+
+## Your year in music
+
+<p align="center">
+  <img src="docs/screens/recap-year-intro.webp" width="200" alt="Your 2026 in music">
+  <img src="docs/screens/recap-year-minutes.webp" width="200" alt="Minutes listened, month by month">
+  <img src="docs/screens/recap-year-top-songs.webp" width="200" alt="Your top songs of the year">
+</p>
+
+Every December, your year as cards you tap through, like Spotify Wrapped: the minutes you listened month by month, your top song (when it started and its biggest day), top songs and artists, top genres, your year month by month, your biggest day, your listening personality, the artists you discovered, your longest streak, your seasons, and a finale to share. Save your top songs of the year as a playlist.
+
+Every month there's a Recap too, with your top songs, artists and albums. It's all worked out on your phone; nothing is sent anywhere.
+
 ## Tidy library
 
 **Clean up my music** fixes names like `03 - Artist - Song (Official Video) [Lyrics]`, finds proper covers and albums, and hides extra copies of the same song (slowed, live and remix versions stay). You check every change first, your files are never touched, and you can undo it all.
 
 ## Sound
 
-Equalizer with presets, bass boost, crossfade between songs, even volume across songs, skip silence and a sleep timer.
+Equalizer with presets, bass boost, crossfade between songs, even volume across songs, skip silence and a sleep timer. The player shows the real audio quality of every song.
 
 ## Looks
 
-- The player takes its colours from each song's cover.
+- The player takes its colours from each song's cover, and full screen matches the cover's real colours.
 - Pick red, green, blue, purple or pink for the rest of the app.
 - A queue you can reorder, a mini player you can swipe up, and the lock screen and notification controls you'd expect.
-
-## Recap
-
-Every month: your top songs, artists and albums, the minutes you listened and your longest streak, as cards you tap through and share. It's worked out on your phone; nothing is sent anywhere.
 
 ## Install
 
